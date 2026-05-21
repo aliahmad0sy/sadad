@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.petra.gov.jo	TRUE	/	FALSE	1999999999	TS012eefff	0117b75b7df2bd73bf7168025c19df0ec1fd37fa97effcc304c55c534c2669760eab9e6ebbb7fb0dc9ea6a4b19bed30e7f5186318a
+www.digitaldubai.ae	TRUE	/	FALSE	1999999999	NSC_tnbsuevcbj.bf_wt_htmc	ffffffff093a1c3845525d5f4f58455e445a4a42378b
+
